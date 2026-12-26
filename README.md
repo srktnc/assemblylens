@@ -6,6 +6,22 @@
 
 Trace Unity assembly dependencies and detect cycles without launching the editor.
 
+## Package installation
+
+Install the .NET 10 tool from [NuGet.org](https://www.nuget.org/packages/Srktnc.AssemblyLens/0.1.0).
+
+```sh
+dotnet tool install --global Srktnc.AssemblyLens --version 0.1.0
+```
+
+With [Homebrew](https://github.com/srktnc/homebrew-packages#homebrew), review the [formula](https://github.com/srktnc/homebrew-packages/blob/main/Formula/assemblylens.rb) before trusting it.
+
+```sh
+brew tap srktnc/packages
+brew trust --formula srktnc/packages/assemblylens
+brew install srktnc/packages/assemblylens
+```
+
 ## Try it
 
 Install the .NET 10 SDK. Save the release .nupkg in a local folder named packages, then run
