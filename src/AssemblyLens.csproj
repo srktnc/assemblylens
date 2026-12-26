@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>assemblylens</ToolCommandName>
+    <PackageId>Srktnc.AssemblyLens</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Serkan Tunç</Authors>
+    <Description>Analyze Unity assembly definitions without starting the editor.</Description>
+    <RepositoryUrl>https://github.com/srktnc/assemblylens</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
